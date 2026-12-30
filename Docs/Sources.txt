@@ -1,0 +1,27 @@
+Models in both scenes
+Kenney Car Kit 3.1 (CC0) — sedan-sports.fbx and race.fbx
+https://kenney.nl/assets/car-kit
+Kenney City Kit Commercial 2.1 (CC0) — building-skyscraper-a.fbx
+https://kenney.nl/assets/city-kit-commercial
+The modular decks, trim, barriers and arches are edits to the supplied scene objects. The track charts were measured from the saved road colliders.
+
+Reference layouts for CS General, Section 5
+SkyRoads 5-3 — https://vgmaps.de/maps/view?m=29536
+SkyRoads 6-1 — https://vgmaps.de/maps/view?m=29537
+
+Audio
+Kenney Impact Sounds (CC0) — impactMetal_heavy_000.ogg
+https://kenney.nl/assets/impact-sounds
+EngineLoop.wav from the handoff — Eponn, Freesound via freesound_community on Pixabay
+https://pixabay.com/sound-effects/film-special-effects-engine-47745/
+Power Up 01A by EdR, Pixabay — edr-power-up-01a-484722.mp3
+https://pixabay.com/sound-effects/film-special-effects-power-up-01a-484722/
+https://pixabay.com/service/license-summary/
+Pulse and the other WAV cues in Resources/Sound were synthesized for the game.
+
+Fonts
+Display.ttf — Barlow Condensed Bold Italic
+https://fonts.google.com/specimen/Barlow+Condensed
+Labels.ttf — Space Grotesk Bold
+https://fonts.google.com/specimen/Space+Grotesk
+The supplied font license texts accompany the project.
